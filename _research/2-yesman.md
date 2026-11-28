@@ -11,8 +11,6 @@ media: /assets/img/yesman/fig2_architecture.png
 thumbnail: /assets/img/yesman/thumb_fig3_front.jpg
 ---
 
-**YESMAN**: **Y**our **E**go-planner **S**houldn't **M**indlessly **A**ccept **N**onsense
-
 ## 문제
 
 Vision-Language Model(VLM)이 high-level decision을 내리고 End-to-End(E2E) planner가 그 결정을 입력받아 경로를 생성하는 구조의 연구가 늘고 있다. 그러나 VLM의 high-level decision도 틀릴 수 있다. 예를 들어 앞차와의 거리가 가까움에도 속도를 높이라고 지시할 수 있다. 이번 연구에서는 실행 가능한 결정만 학습한 E2E planner가 이러한 결정을 입력받았을 때 안전한 경로를 대부분 생성하지 못한다는 것을 보인다. 이어서 실행할 수 없는 결정의 예를 함께 학습시키면 안전율이 높아지는지 검증한다. 또한 규칙으로 만든 오답과 실제 VLM의 오답은 구성이 다를 수 있다. 따라서 규칙으로 만든 오답만으로 평가하면 결과가 어떻게 달라지는지도 확인한다.

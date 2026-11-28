@@ -453,6 +453,19 @@ h3[id] {
   color: var(--ink-body);
 }
 
+.back-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.back-period {
+  font-size: 15px;
+  color: var(--ink-mute);
+  white-space: nowrap;
+}
+
 .back-link {
   display: inline-flex;
   align-items: center;

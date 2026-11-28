@@ -7,9 +7,10 @@ layout: default
     title, description        name and one-line summary
     stack                     list of tech tags
     paper, code, video        links (optional)
-    media                     image/GIF/mp4 shown under the header (optional)
+    media                     image/GIF/mp4 shown under the header (optional; omitted if unset)
     media_caption
-    period, role, venue       shown in the info band
+    period                    shown right of the ← Research link
+    role, venue               shown in the info band
     thumbnail, placeholder    card image on the home and Research pages
     featured, post_no         pick the home page's three cards; post_no is the post number (1, 2, 3, ...), highest first
   Research notes for it live in _research_notes/ with `research: <this file's name>`.
@@ -19,7 +20,9 @@ layout: default
 {% assign notes = site.research_notes | where: 'research', page.slug %}
 {% assign view_parts = content | split: '<!-- detail -->' %}
 
-<div class="paper-page"> <a class="back-link" href="{{ '/research/' | relative_url }}">← Research</a>
+<div class="paper-page"> <div class="back-row"> <a class="back-link" href="{{ '/research/' | relative_url }}">← Research</a>
+{% if page.period %}<span class="back-period">{{ page.period }}</span>{% endif %}
+</div>
 
 <div class="title-row"> <h1>{{ page.title }}</h1>
 <div class="title-actions">
@@ -43,22 +46,19 @@ layout: default
 {% if page.video %}<a href="{{ page.video }}" target="_blank" rel="noopener"><span aria-hidden="true">🎬</span>Video</a>{% endif %}
 </div> </div>
 
-<figure class="research-media"> <div class="research-media-frame">
 {% if page.media %}
+<figure class="research-media"> <div class="research-media-frame">
   {% assign media_ext = page.media | split: '.' | last | downcase %}
   {% if media_ext == 'mp4' or media_ext == 'webm' %}
     <video src="{{ page.media | relative_url }}" controls muted loop playsinline></video>
   {% else %}
     <img src="{{ page.media | relative_url }}" alt="{{ page.media_caption | default: page.title }}">
   {% endif %}
-{% else %}
-  {% include paper_placeholder.liquid kind=page.placeholder %}
+</div> {% if page.media_caption %}<figcaption>{{ page.media_caption }}</figcaption>{% endif %} </figure>
 {% endif %}
-</div> <figcaption>{{ page.media_caption | default: '[대표 데모 영상 또는 결과 그림]' }}</figcaption> </figure>
 
-{% if page.period or page.role or page.venue %}
+{% if page.role or page.venue %}
   <dl class="info-band">
-  {% if page.period %}<div><dt>기간</dt><dd>{{ page.period }}</dd></div>{% endif %}
   {% if page.role %}<div><dt>역할</dt><dd>{{ page.role }}</dd></div>{% endif %}
   {% if page.venue %}<div><dt>발표</dt><dd>{{ page.venue }}</dd></div>{% endif %}
   </dl>
