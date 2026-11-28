@@ -15,9 +15,6 @@
   </div>
   <div class="research-card-body">
     <h3>{{ p.title }}</h3>
-    {% if p.description %}
-      <p>{{ p.description }}</p>
-    {% endif %}
     {% if p.stack %}
       <div class="tag-row">
         {% for t in p.stack -%}

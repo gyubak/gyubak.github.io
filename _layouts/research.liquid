@@ -4,7 +4,7 @@ layout: default
 {%- comment -%}
   One research (files in _research/).
   Front matter:
-    title, description        name and one-line summary
+    title, description        name and one-line summary (description is used only for meta tags, not shown)
     stack                     list of tech tags
     paper, code, video        links (optional)
     media                     image/GIF/mp4 shown under the header (optional; omitted if unset)
@@ -33,8 +33,6 @@ layout: default
 {% endif %}
 </div>
 </div>
-
-{% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
 
 <div class="meta-row"> <div class="tag-row">
 {% for t in page.stack -%}
