@@ -6,8 +6,8 @@ nav: true
 nav_order: 3
 ---
 
-<!-- Same heading position as Research and Study (.paper-page). Papers come from _bibliography/papers.bib. -->
-<div class="paper-page">
+<!-- Same heading position and white sheet as Research and Study (.paper-page.paper-sheet). Papers come from _bibliography/papers.bib. -->
+<div class="paper-page paper-sheet">
   <h1>Publications</h1>
 
   {% capture paper_count %}{% bibliography_count %}{% endcapture %} {% assign paper_count = paper_count | strip | plus: 0 %} {% if paper_count > 0 %}

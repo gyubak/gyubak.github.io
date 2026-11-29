@@ -445,10 +445,9 @@ h3[id] {
   }
 }
 
-// Single posts (research, project, study, research note) and the home page:
-// the content sits on a white sheet laid over the off-white ground. List pages
-// (Research, Projects, Study, Publications) sit on the ground.
-.paper-sheet {
+// Every page's content sits on one white sheet laid over the off-white ground.
+// The theme's own pages (404, repositories) get the same sheet further down.
+@mixin paper-sheet {
   margin: 32px 0 72px;
   padding: 40px 48px 64px;
   background: var(--paper-card);
@@ -462,9 +461,24 @@ h3[id] {
   }
 }
 
-// On the home sheet the sheet's own bottom padding ends the page.
-.home-sheet > .home-section:last-child {
-  padding-bottom: 0;
+.paper-sheet {
+  @include paper-sheet;
+}
+
+// Cards inside the sheet share its white, so a stronger line keeps them apart.
+.paper-sheet .paper-card {
+  border-color: var(--paper-line-strong);
+}
+
+// The home hero's own top padding already places the name level with the list
+// page titles (see .home-hero), so the sheet adds none on top. The sheet's
+// bottom padding ends the page, so the last section drops its own.
+.home-sheet {
+  padding-top: 0;
+
+  > .home-section:last-child {
+    padding-bottom: 0;
+  }
 }
 
 .lead {
@@ -794,10 +808,6 @@ h3[id] {
 // The card's own border closes the list, so the first and last row lines are dropped.
 .home-list-card {
   padding: 8px 24px;
-
-  &.project-list {
-    border-top: 1px solid var(--paper-line);
-  }
 
   .project-row:last-child,
   .study-item:last-child {
@@ -1542,7 +1552,7 @@ h3[id] {
 // Pages still drawn by the theme's own layouts (404, repositories) put their
 // title where .paper-page does, so headings never jump between pages.
 .container[role="main"] > .post {
-  padding: 40px 0 72px;
+  @include paper-sheet;
 
   > .post-header {
     margin: 0 0 24px;
