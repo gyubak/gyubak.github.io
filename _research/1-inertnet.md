@@ -1,11 +1,11 @@
 ---
-title: "궤적 예측에서 Mamba와 GRU encoder의 사전 등록 비교"
+title: "궤적 예측에서 Mamba와 GRU encoder 비교"
 # description: "같은 구조에서 시간축 encoder만 바꾼 사전 등록 비교에서 Mamba의 경로 오차는 GRU보다 표준 예측에서 6.4% 작았고 가림 예측에서 10.2% 작았다. 우세의 대부분은 가린 동안의 상태 유지가 아니라 미래 예측에서 나왔다."
 stack: [Mamba, GRU, PyTorch, Waymo Open Motion Dataset]
 placeholder: cloud
 featured: true
 post_no: 1
-period: "Nov 2026"
+period: "Sep 2026 - Nov 2026"
 code: https://github.com/gyubak/inertnet
 thumbnail: /assets/img/inertnet/thumb.png
 ---
