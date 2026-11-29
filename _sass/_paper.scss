@@ -470,15 +470,9 @@ h3[id] {
   border-color: var(--paper-line-strong);
 }
 
-// The home hero's own top padding already places the name level with the list
-// page titles (see .home-hero), so the sheet adds none on top. The sheet's
-// bottom padding ends the page, so the last section drops its own.
-.home-sheet {
-  padding-top: 0;
-
-  > .home-section:last-child {
-    padding-bottom: 0;
-  }
+// The sheet's bottom padding ends the home page, so the last section drops its own.
+.home-sheet > .home-section:last-child {
+  padding-bottom: 0;
 }
 
 .lead {
