@@ -3,7 +3,7 @@
  *
  * Loaded last from assets/css/main.scss, so it wins over the theme's defaults.
  * Rules of the design:
- *   - one ground (white graph paper), one accent (ink navy), one warm secondary
+ *   - one ground (light-gray graph paper), one accent (ink navy), one warm secondary
  *   - one typeface for everything people read: Montserrat for Latin and
  *     Pretendard for Hangul (Montserrat has no Hangul, so the stack falls
  *     through to Pretendard); mono is kept for code only
@@ -16,10 +16,10 @@
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.css");
 
 :root {
-  --paper-bg: #ffffff;
+  --paper-bg: #f2f3f5;
   --paper-card: #ffffff;
-  --paper-sunk: #f4f5f7;
-  --paper-tag: #eef0f3;
+  --paper-sunk: #e9ebee;
+  --paper-tag: #e6e8ec;
   --paper-line: #e3e6eb;
   --paper-line-strong: #cfd4db;
   --paper-mute-line: #a9b0ba;
@@ -28,10 +28,9 @@
   --ink-soft: #4b4f56;
   --ink-mute: #646a73;
 
-  // graph-paper grid on the page ground: a fine cell and a bolder line every 5 cells
+  // graph-paper grid on the page ground: one cell size, one line weight
   --grid-cell: 24px;
-  --grid-minor: rgba(31, 78, 140, 0.06);
-  --grid-major: rgba(31, 78, 140, 0.11);
+  --grid-line: rgba(31, 78, 140, 0.07);
   --accent: #1f4e8c;
   --accent-warm: #b4532a;
 
@@ -67,15 +66,9 @@ html {
 body {
   background-color: var(--paper-bg);
   background-image:
-    linear-gradient(to right, var(--grid-major) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid-major) 1px, transparent 1px),
-    linear-gradient(to right, var(--grid-minor) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid-minor) 1px, transparent 1px);
-  background-size:
-    calc(var(--grid-cell) * 5) calc(var(--grid-cell) * 5),
-    calc(var(--grid-cell) * 5) calc(var(--grid-cell) * 5),
-    var(--grid-cell) var(--grid-cell),
-    var(--grid-cell) var(--grid-cell);
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: var(--grid-cell) var(--grid-cell);
   background-position: center top;
   color: var(--ink);
   font-family: var(--font-sans);
