@@ -3,7 +3,7 @@
  *
  * Loaded last from assets/css/main.scss, so it wins over the theme's defaults.
  * Rules of the design:
- *   - one ground (notebook paper), one accent (ink navy), one warm secondary
+ *   - one ground (white graph paper), one accent (ink navy), one warm secondary
  *   - one typeface for everything people read: Montserrat for Latin and
  *     Pretendard for Hangul (Montserrat has no Hangul, so the stack falls
  *     through to Pretendard); mono is kept for code only
@@ -16,17 +16,22 @@
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.css");
 
 :root {
-  --paper-bg: #f7f3ea;
-  --paper-card: #fffdf8;
-  --paper-sunk: #f1ebdd;
-  --paper-tag: #ede6d6;
-  --paper-line: #e3dccb;
-  --paper-line-strong: #d6cdb8;
-  --paper-mute-line: #b9af99;
-  --ink: #23201a;
-  --ink-body: #3e3a32;
-  --ink-soft: #57514a;
-  --ink-mute: #6b6457;
+  --paper-bg: #ffffff;
+  --paper-card: #ffffff;
+  --paper-sunk: #f4f5f7;
+  --paper-tag: #eef0f3;
+  --paper-line: #e3e6eb;
+  --paper-line-strong: #cfd4db;
+  --paper-mute-line: #a9b0ba;
+  --ink: #1c1e21;
+  --ink-body: #33363b;
+  --ink-soft: #4b4f56;
+  --ink-mute: #646a73;
+
+  // graph-paper grid on the page ground: a fine cell and a bolder line every 5 cells
+  --grid-cell: 24px;
+  --grid-minor: rgba(31, 78, 140, 0.06);
+  --grid-major: rgba(31, 78, 140, 0.11);
   --accent: #1f4e8c;
   --accent-warm: #b4532a;
 
@@ -61,6 +66,17 @@ html {
 
 body {
   background-color: var(--paper-bg);
+  background-image:
+    linear-gradient(to right, var(--grid-major) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-major) 1px, transparent 1px),
+    linear-gradient(to right, var(--grid-minor) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-minor) 1px, transparent 1px);
+  background-size:
+    calc(var(--grid-cell) * 5) calc(var(--grid-cell) * 5),
+    calc(var(--grid-cell) * 5) calc(var(--grid-cell) * 5),
+    var(--grid-cell) var(--grid-cell),
+    var(--grid-cell) var(--grid-cell);
+  background-position: center top;
   color: var(--ink);
   font-family: var(--font-sans);
   font-weight: 400;
