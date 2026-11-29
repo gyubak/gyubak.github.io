@@ -93,16 +93,7 @@ P2의 G는 {0.5, 1.0, 1.5, 2.0}초 중 하나를 에이전트마다 고정 시�
 
 ### 2.2 모델
 
-```
-        [GT Head]                 [Traj Head] (예측 시작 시점에서만)
-              ↑                       ↑
-  h_{t-1} → [Encoder: Mamba | GRU] → h_t
-              ↑
-   보이는 스텝: [Cross-Attn]  ← key, value: 지도 토큰 + 보이는 다른 에이전트 토큰
-                    ↑ query
-               에이전트 토큰
-   가려진 스텝: 결측 토큰 + 종류 임베딩 (Cross-Attn 건너뜀)
-```
+![InertNet 한 스텝의 계산](/assets/img/inertnet/fig_architecture.png)
 
 *Figure 2. 한 스텝의 계산. 학습과 평가에서 같은 구조를 사용하며 입력과 head를 적용하는 시점만 다르다.*
 
