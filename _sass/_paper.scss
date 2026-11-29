@@ -3,7 +3,7 @@
  *
  * Loaded last from assets/css/main.scss, so it wins over the theme's defaults.
  * Rules of the design:
- *   - one ground (light-gray graph paper), one accent (ink navy), one warm secondary
+ *   - one ground (cool off-white), one accent (ink navy), one warm secondary
  *   - one typeface for everything people read: Montserrat for Latin and
  *     Pretendard for Hangul (Montserrat has no Hangul, so the stack falls
  *     through to Pretendard); mono is kept for code only
@@ -27,10 +27,6 @@
   --ink-body: #33363b;
   --ink-soft: #4b4f56;
   --ink-mute: #646a73;
-
-  // graph-paper grid on the page ground: one cell size, one line weight
-  --grid-cell: 24px;
-  --grid-line: rgba(31, 78, 140, 0.07);
   --accent: #1f4e8c;
   --accent-warm: #b4532a;
 
@@ -65,11 +61,6 @@ html {
 
 body {
   background-color: var(--paper-bg);
-  background-image:
-    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-  background-size: var(--grid-cell) var(--grid-cell);
-  background-position: center top;
   color: var(--ink);
   font-family: var(--font-sans);
   font-weight: 400;
@@ -455,7 +446,7 @@ h3[id] {
 }
 
 // Single posts (research, project, study, research note): the text sits on a
-// white sheet laid over the graph-paper ground. List pages stay on the grid.
+// white sheet laid over the off-white ground. List pages sit on the ground.
 .paper-page.paper-sheet {
   margin: 32px 0 72px;
   padding: 40px 48px 64px;
