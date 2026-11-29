@@ -14,6 +14,7 @@ layout: default
 {% assign display_name = page.display_name | default: site.title %}
 {% assign socials = site.data.socials %}
 
+<div class="paper-sheet home-sheet">
 <section class="home-hero">
   <div class="home-hero-text">
     <h1 class="home-name">
@@ -149,5 +150,6 @@ layout: default
     </div>
   </div>
 </section>
+</div>
 
 {% include paper_scripts.liquid %}

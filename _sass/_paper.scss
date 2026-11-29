@@ -445,9 +445,10 @@ h3[id] {
   }
 }
 
-// Single posts (research, project, study, research note): the text sits on a
-// white sheet laid over the off-white ground. List pages sit on the ground.
-.paper-page.paper-sheet {
+// Single posts (research, project, study, research note) and the home page:
+// the content sits on a white sheet laid over the off-white ground. List pages
+// (Research, Projects, Study, Publications) sit on the ground.
+.paper-sheet {
   margin: 32px 0 72px;
   padding: 40px 48px 64px;
   background: var(--paper-card);
@@ -459,6 +460,11 @@ h3[id] {
     padding: 24px 16px 40px;
     border-radius: 8px;
   }
+}
+
+// On the home sheet the sheet's own bottom padding ends the page.
+.home-sheet > .home-section:last-child {
+  padding-bottom: 0;
 }
 
 .lead {
