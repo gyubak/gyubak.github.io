@@ -104,7 +104,7 @@ layout: default
       <h2 id="home-projects">Projects</h2>
       <a href="{{ '/projects/' | relative_url }}">전체 보기 →</a>
     </div>
-    <div class="project-list">
+    <div class="project-list paper-card home-list-card">
       {% for project in home_projects limit: 3 %}
         {% include project_row.liquid project=project %}
       {% endfor %}
@@ -117,7 +117,7 @@ layout: default
 <section class="home-section" aria-labelledby="home-study">
   <h2 id="home-study">Study</h2>
   <div class="study-columns">
-    <div class="study-column">
+    <div class="study-column paper-card home-list-card">
       <div class="study-column-head">
         <h3>기초 · 응용</h3>
         <a href="{{ '/study/' | relative_url }}">전체 보기 →</a>
@@ -133,7 +133,7 @@ layout: default
         <p class="empty-note">아직 글이 없어요.</p>
       {% endfor %}
     </div>
-    <div class="study-column">
+    <div class="study-column paper-card home-list-card">
       <div class="study-column-head">
         <h3>Review</h3>
         <a href="{{ '/study/#review' | relative_url }}">전체 보기 →</a>

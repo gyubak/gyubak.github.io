@@ -16,7 +16,7 @@
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.css");
 
 :root {
-  --paper-bg: #f2f3f5;
+  --paper-bg: #f7f8fa;
   --paper-card: #ffffff;
   --paper-sunk: #e9ebee;
   --paper-tag: #e6e8ec;
@@ -454,6 +454,22 @@ h3[id] {
   }
 }
 
+// Single posts (research, project, study, research note): the text sits on a
+// white sheet laid over the graph-paper ground. List pages stay on the grid.
+.paper-page.paper-sheet {
+  margin: 32px 0 72px;
+  padding: 40px 48px 64px;
+  background: var(--paper-card);
+  border: 1px solid var(--paper-line);
+  border-radius: 12px;
+
+  @media (max-width: 640px) {
+    margin: 16px -8px 40px;
+    padding: 24px 16px 40px;
+    border-radius: 8px;
+  }
+}
+
 .lead {
   margin: 0 0 16px;
   max-width: 760px;
@@ -772,6 +788,27 @@ h3[id] {
 
   &:hover .study-item-title {
     color: var(--accent);
+  }
+}
+
+/* ------------------------------------- home: project and study list cards */
+
+// Projects and each Study column sit on one white card, like the research cards.
+// The card's own border closes the list, so the first and last row lines are dropped.
+.home-list-card {
+  padding: 8px 24px;
+
+  &.project-list {
+    border-top: 1px solid var(--paper-line);
+  }
+
+  .project-row:last-child,
+  .study-item:last-child {
+    border-bottom: 0;
+  }
+
+  .study-column-head {
+    padding-top: 8px;
   }
 }
 

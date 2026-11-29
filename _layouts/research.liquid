@@ -20,7 +20,7 @@ layout: default
 {% assign notes = site.research_notes | where: 'research', page.slug %}
 {% assign view_parts = content | split: '<!-- detail -->' %}
 
-<div class="paper-page"> <div class="back-row"> <a class="back-link" href="{{ '/research/' | relative_url }}">← Research</a>
+<div class="paper-page paper-sheet"> <div class="back-row"> <a class="back-link" href="{{ '/research/' | relative_url }}">← Research</a>
 {% if page.period %}<span class="back-period">{{ page.period }}</span>{% endif %}
 </div>
 
