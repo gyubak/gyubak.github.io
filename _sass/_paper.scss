@@ -557,6 +557,13 @@ h3[id] {
       color: var(--accent);
     }
   }
+
+  // text glyph in place of an emoji, e.g. "</>" before Code
+  .link-glyph {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 600;
+  }
 }
 
 .section-head,

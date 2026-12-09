@@ -1,10 +1,10 @@
 {%- comment -%}
   One project as a list row. Usage: {% include project_row.liquid project=project %}
   detail: false   the row is plain text, not a link (no write-up shown); for work under NDA
-  role            a string or a list; shown under the title as "· "-joined text
+  role            a string or a list; shown under the title, joined with ", "
 {%- endcomment -%}
 {% assign p = include.project %}
-{% assign role_text = p.role | join: ' · ' %}
+{% assign role_text = p.role | join: ', ' %}
 {% if p.detail == false %}<div class="project-row is-static">{% else %}<a class="project-row" href="{{ p.url | relative_url }}">{% endif %}
   <span class="project-row-main">
     <span class="project-row-title">{{ p.title }}</span>
