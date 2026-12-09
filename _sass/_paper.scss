@@ -1629,4 +1629,14 @@ h3[id] {
 
 .project-row-meta {
   flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end; // period on top, partner right below it
+  text-align: right;
+
+  // On a phone the meta wraps under the title, so it lines up on the left.
+  @media (max-width: 640px) {
+    align-items: flex-start;
+    text-align: left;
+  }
 }

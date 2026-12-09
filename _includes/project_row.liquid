@@ -13,8 +13,7 @@
     {%- endif %}
   </span>
   <span class="paper-label project-row-meta">
-    {%- if p.partner %}{{ p.partner }}{% endif -%}
-    {%- if p.partner and p.period %} · {% endif -%}
-    {%- if p.period %}{{ p.period }}{% endif -%}
+    {%- if p.period %}<span>{{ p.period }}</span>{% endif -%}
+    {%- if p.partner %}<span>{{ p.partner }}</span>{% endif -%}
   </span>
 {% if p.detail == false %}</div>{% else %}</a>{% endif %}
