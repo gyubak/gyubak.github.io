@@ -496,6 +496,20 @@ h3[id] {
   white-space: nowrap;
 }
 
+// Projects: period on the link's line, partner on the line below, both right-aligned.
+.back-row-top {
+  align-items: flex-start;
+}
+
+.back-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding-top: 9px; // centres the first line (26px) on the 44px link row
+  line-height: 26px;
+  text-align: right;
+}
+
 .back-link {
   display: inline-flex;
   align-items: center;
@@ -1587,6 +1601,10 @@ h3[id] {
       color: var(--accent);
     }
   }
+}
+
+.project-row.is-static:hover .project-row-title {
+  color: inherit; // not a link, so no hover colour
 }
 
 .project-row-main {

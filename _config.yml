@@ -8,8 +8,7 @@ middle_name:
 last_name: Bak
 contact_note: >
   이메일로 연락 주세요.
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  자율주행과 로보틱스를 위한 AI 모델을 연구합니다.
+description: # left empty on purpose: no site-wide summary in link previews
 footer_text: >
   Built with <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> · Jekyll · GitHub Pages
 keywords: autonomous driving, robotics, machine learning, trajectory prediction

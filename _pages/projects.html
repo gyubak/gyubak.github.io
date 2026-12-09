@@ -9,7 +9,6 @@ nav_order: 2
 <!-- Industry projects (files in _projects/). Research lives in _research/. -->
 <div class="paper-page paper-sheet">
   <h1>Projects</h1>
-  <p class="lead">기업과 함께 실제 제품의 문제를 다룬 프로젝트입니다.</p>
 
   <div class="project-list">
     {% assign sorted = site.projects | sort: 'post_no' | reverse %} {% for project in sorted %} {% include project_row.liquid project=project %} {% else %}

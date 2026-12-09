@@ -1,10 +1,15 @@
-{%- comment -%} One industry project as a list row. Usage: {% include project_row.liquid project=project %} {%- endcomment -%}
+{%- comment -%}
+  One project as a list row. Usage: {% include project_row.liquid project=project %}
+  detail: false   the row is plain text, not a link (no write-up shown); for work under NDA
+  role            a string or a list; shown under the title as "· "-joined text
+{%- endcomment -%}
 {% assign p = include.project %}
-<a class="project-row" href="{{ p.url | relative_url }}">
+{% assign role_text = p.role | join: ' · ' %}
+{% if p.detail == false %}<div class="project-row is-static">{% else %}<a class="project-row" href="{{ p.url | relative_url }}">{% endif %}
   <span class="project-row-main">
     <span class="project-row-title">{{ p.title }}</span>
-    {% if p.description -%}
-      <span class="project-row-desc">{{ p.description }}</span>
+    {% if role_text != '' -%}
+      <span class="project-row-desc">{{ role_text }}</span>
     {%- endif %}
   </span>
   <span class="paper-label project-row-meta">
@@ -12,4 +17,4 @@
     {%- if p.partner and p.period %} · {% endif -%}
     {%- if p.period %}{{ p.period }}{% endif -%}
   </span>
-</a>
+{% if p.detail == false %}</div>{% else %}</a>{% endif %}
