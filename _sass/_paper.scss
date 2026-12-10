@@ -1142,9 +1142,15 @@ h3[id] {
     color: var(--ink-body);
   }
 
-  img {
+  img,
+  video {
     max-width: 100%;
     border-radius: 8px;
+  }
+
+  video {
+    display: block;
+    margin: 0 0 1rem;
   }
 
   table {
@@ -1610,8 +1616,13 @@ h3[id] {
   }
 }
 
-.project-row.is-static:hover .project-row-title {
-  color: inherit; // not a link, so no hover colour
+// detail: false rows are not links: no hover colour, and a "not allowed" cursor.
+.project-row.is-static {
+  cursor: not-allowed;
+
+  &:hover .project-row-title {
+    color: inherit;
+  }
 }
 
 .project-row-main {
