@@ -1558,6 +1558,25 @@ h3[id] {
   }
 }
 
+// Education: no date column; each line has its right-hand detail (dates, GPA).
+.cv-entry.is-edu {
+  display: block;
+}
+
+.cv-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 2px 16px;
+}
+
+.cv-right {
+  font-size: 15px;
+  color: var(--ink-mute);
+  white-space: nowrap;
+}
+
 .cv-highlights {
   margin: 6px 0 0;
   padding-left: 18px;

@@ -18,14 +18,18 @@ WORK = ROOT / ".cv-build"
 
 
 def strip_flags(sections, resume_only):
-    """resume 플래그를 정리한다. resume_only면 resume: true 항목만 남긴다."""
+    """resume 플래그를 정리하고 gpa를 highlights로 옮긴다. resume_only면 resume: true 항목만 남긴다."""
     result = {}
     for title, entries in sections.items():
         kept = []
         for entry in entries:
             if isinstance(entry, dict):
                 flagged = bool(entry.get("resume", False))
-                entry = {k: v for k, v in entry.items() if k != "resume"}
+                gpa = entry.get("gpa")
+                entry = {k: v for k, v in entry.items() if k not in ("resume", "gpa")}
+                if gpa:
+                    # RenderCV has no GPA field, so the PDF shows it as the first highlight.
+                    entry["highlights"] = [f"GPA: {gpa}"] + list(entry.get("highlights") or [])
             else:
                 flagged = False
             if not resume_only or flagged:
