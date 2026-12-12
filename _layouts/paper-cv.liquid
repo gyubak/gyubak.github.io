@@ -30,6 +30,14 @@ layout: default
         {% assign heading = titles[key] | default: key | replace: '_', ' ' | capitalize %}
         <section class="cv-section">
           <h2 id="cv-{{ key | slugify }}">{{ heading }}</h2>
+          {%- comment -%} A section of one-line items (awards, talks) is one bulleted list, not ruled rows. {%- endcomment -%}
+          {% if entries[0].bullet %}
+            <ul class="cv-bullets">
+              {% for e in entries %}
+                <li>{{ e.bullet | replace: '|', '&#124;' | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+              {% endfor %}
+            </ul>
+          {% else %}
           {% for e in entries %}
             {% capture when %}
               {%- if e.start_date -%}
@@ -110,6 +118,7 @@ layout: default
               </div>
             {% endif %}
           {% endfor %}
+          {% endif %}
         </section>
       {% endfor %}
     </div>

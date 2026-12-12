@@ -1558,6 +1558,19 @@ h3[id] {
   }
 }
 
+// One-line sections (awards, talks): a plain bulleted list under the heading.
+.cv-bullets {
+  margin: 16px 0 0;
+  padding-left: 18px;
+
+  li {
+    padding: 4px 0;
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--ink-body);
+  }
+}
+
 // Education: the degree line carries the GPA at its right end.
 .cv-row {
   display: flex;

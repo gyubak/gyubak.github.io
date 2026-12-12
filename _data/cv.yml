@@ -83,10 +83,11 @@ cv:
     #   - bullet: "[Talk Title] | [Event], [Oral/Poster] (2026)"
 
     honors_and_awards:
-      - bullet: "Bronze Prize, Capstone Design Competition | School of Mechanical Engineering, University of Ulsan (2023)"
+      # 연도, 상 이름, 대회 이름, 주관 기관 순서
+      - bullet: "2023, Bronze Prize, Capstone Design Competition, University of Ulsan"
         resume: true
-      - bullet: "Honorable Mention, USG Competency Platform Coding Academy Showcase | Ulsan-Gyeongnam Regional Innovation Platform (2022)"
-      - bullet: "Silver Prize, Formula Division, KSAE Student Car Competition | Korean Society of Automotive Engineers (2021)"
+      - bullet: "2022, Honorable Mention, USG Competency Platform Coding Academy Showcase, Ulsan-Gyeongnam Regional Innovation Platform"
+      - bullet: "2021, Silver Prize (Formula Division), KSAE Student Car Competition, Korean Society of Automotive Engineers"
         resume: true
 
     skills:
@@ -99,7 +100,7 @@ cv:
 
     activities:
       - name: "Industry Field Trip to Germany on Future Mobility and Advanced Manufacturing"
-        date: "2023"
+        date: 2023-08
         location: Germany
         highlights:
           - "Selected as one of 11 students through GPA screening and an interview (University of Ulsan)"
