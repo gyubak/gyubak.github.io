@@ -66,7 +66,7 @@ layout: default
                   {% if e.highlights %}
                     <ul class="cv-highlights">
                       {% for h in e.highlights %}
-                        <li>{{ h | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+                        <li>{{ h | replace: '|', '&#124;' | markdownify | remove: '<p>' | remove: '</p>' }}</li>
                       {% endfor %}
                     </ul>
                   {% endif %}
@@ -75,7 +75,7 @@ layout: default
             {% elsif e.bullet %}
               <div class="cv-entry is-line">
                 <span class="cv-when"></span>
-                <div class="cv-what">{{ e.bullet | markdownify | remove: '<p>' | remove: '</p>' }}</div>
+                <div class="cv-what">{{ e.bullet | replace: '|', '&#124;' | markdownify | remove: '<p>' | remove: '</p>' }}</div>
               </div>
             {% else %}
               <div class="cv-entry">
@@ -102,7 +102,7 @@ layout: default
                   {% if e.highlights %}
                     <ul class="cv-highlights">
                       {% for h in e.highlights %}
-                        <li>{{ h | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+                        <li>{{ h | replace: '|', '&#124;' | markdownify | remove: '<p>' | remove: '</p>' }}</li>
                       {% endfor %}
                     </ul>
                   {% endif %}

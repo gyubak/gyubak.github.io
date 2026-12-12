@@ -126,7 +126,7 @@ layout: default
       {% for post in study_posts limit: 3 %}
         <a class="study-item" href="{{ post.url | relative_url }}">
           <span class="paper-label is-accent">
-            {%- if post.section == 'basic' %}기초{% else %}응용{% endif %} · {{ post.subject -}}
+            {%- if post.section == 'basic' %}기초{% else %}응용{% endif %} | {{ post.subject -}}
           </span>
           <span class="study-item-title">{{ post.title }}</span>
         </a>
