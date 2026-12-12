@@ -2,7 +2,7 @@
 layout: default
 ---
 {%- comment -%}
-  CV page drawn from _data/cv.yml — the same file bin/build_cv.py turns into
+  CV page drawn from _data/cv.yml, the same file bin/build_cv.py turns into
   assets/pdf/CV.pdf and assets/pdf/Resume.pdf.
   Front matter: section_titles (map from a section key to the heading shown here)
 {%- endcomment -%}
@@ -33,9 +33,10 @@ layout: default
           {% for e in entries %}
             {% capture when %}
               {%- if e.start_date -%}
-                {{ e.start_date | replace: '-', '.' }} – {{ e.end_date | default: 'present' | replace: '-', '.' | replace: 'present', 'Present' }}
+                {%- assign end_date = e.end_date | default: 'present' -%}
+                {% include cv_date.liquid d=e.start_date %} - {% include cv_date.liquid d=end_date %}
               {%- elsif e.date -%}
-                {{ e.date | replace: '-', '.' }}
+                {% include cv_date.liquid d=e.date %}
               {%- endif -%}
             {% endcapture %}
             {% if e.label and e.details %}
@@ -49,27 +50,27 @@ layout: default
                 </div>
               </div>
             {% elsif e.institution %}
-              {%- comment -%} Education: school and dates on line 1, degree and GPA on line 2. {%- endcomment -%}
-              <div class="cv-entry is-edu">
-                <div class="cv-row">
+              {%- comment -%} Education: dates on the left like other entries; GPA at the right of the degree line. {%- endcomment -%}
+              <div class="cv-entry">
+                <span class="cv-when">{{ when | strip }}</span>
+                <div class="cv-what">
                   <span class="cv-title">{{ e.institution }}</span>
-                  <span class="cv-right">{{ when | strip }}</span>
+                  <div class="cv-row">
+                    <span class="cv-sub">
+                      {{- e.degree -}}
+                      {%- if e.degree and e.area %} in {% endif -%}
+                      {{- e.area -}}
+                    </span>
+                    {% if e.gpa %}<span class="cv-right">GPA: {{ e.gpa }}</span>{% endif %}
+                  </div>
+                  {% if e.highlights %}
+                    <ul class="cv-highlights">
+                      {% for h in e.highlights %}
+                        <li>{{ h | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+                      {% endfor %}
+                    </ul>
+                  {% endif %}
                 </div>
-                <div class="cv-row">
-                  <span class="cv-sub">
-                    {{- e.degree -}}
-                    {%- if e.degree and e.area %} in {% endif -%}
-                    {{- e.area -}}
-                  </span>
-                  {% if e.gpa %}<span class="cv-right">GPA: {{ e.gpa }}</span>{% endif %}
-                </div>
-                {% if e.highlights %}
-                  <ul class="cv-highlights">
-                    {% for h in e.highlights %}
-                      <li>{{ h | markdownify | remove: '<p>' | remove: '</p>' }}</li>
-                    {% endfor %}
-                  </ul>
-                {% endif %}
               </div>
             {% elsif e.bullet %}
               <div class="cv-entry is-line">
@@ -84,7 +85,7 @@ layout: default
                     <span class="cv-title">{{ e.position }}</span>
                     <span class="cv-sub">
                       {{- e.company -}}
-                      {%- if e.location %} · {{ e.location }}{% endif -%}
+                      {%- if e.location %} | {{ e.location }}{% endif -%}
                     </span>
                   {% elsif e.authors %}
                     <span class="cv-title">{{ e.title }}</span>

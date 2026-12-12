@@ -2,7 +2,7 @@
 title: "[학부] 차선 유지 및 추월 보조 ADAS 시스템 개발"
 stack: [Python, OpenCV, Raspberry Pi, Arduino, YDLiDAR X4]
 post_no: 1
-period: "2023.08 – 2023.12."
+period: "Aug 2023 - Dec 2023"
 partner: "학부 캡스톤디자인"
 role: [카메라 및 LiDAR 융합 ADAS(rule-based) 알고리즘 개발]
 detail: true

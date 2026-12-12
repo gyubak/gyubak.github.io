@@ -1558,11 +1558,7 @@ h3[id] {
   }
 }
 
-// Education: no date column; each line has its right-hand detail (dates, GPA).
-.cv-entry.is-edu {
-  display: block;
-}
-
+// Education: the degree line carries the GPA at its right end.
 .cv-row {
   display: flex;
   flex-wrap: wrap;

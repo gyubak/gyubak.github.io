@@ -20,7 +20,7 @@ cv:
       - institution: University of Ulsan
         degree: B.S.
         area: Mechanical Engineering
-        gpa: "[4.02]/4.5"
+        gpa: "4.02/4.5"
         start_date: 2018-03
         end_date: 2024-02
         location: Ulsan, Korea
@@ -80,13 +80,13 @@ cv:
     #     resume: true
 
     # talks:
-    #   - bullet: "[Talk Title] — [Event], [Oral/Poster] (2026)"
+    #   - bullet: "[Talk Title] | [Event], [Oral/Poster] (2026)"
 
     honors_and_awards:
-      - bullet: "Bronze Prize, Capstone Design Competition — School of Mechanical Engineering, University of Ulsan (2023)"
+      - bullet: "Bronze Prize, Capstone Design Competition | School of Mechanical Engineering, University of Ulsan (2023)"
         resume: true
-      - bullet: "Honorable Mention, USG Competency Platform Coding Academy Showcase — Ulsan-Gyeongnam Regional Innovation Platform (2022)"
-      - bullet: "Silver Prize, Formula Division, KSAE Student Car Competition — Korean Society of Automotive Engineers (2021)"
+      - bullet: "Honorable Mention, USG Competency Platform Coding Academy Showcase | Ulsan-Gyeongnam Regional Innovation Platform (2022)"
+      - bullet: "Silver Prize, Formula Division, KSAE Student Car Competition | Korean Society of Automotive Engineers (2021)"
         resume: true
 
     skills:

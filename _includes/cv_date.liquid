@@ -1,0 +1,12 @@
+{%- comment -%}
+  One CV date. Usage: {% include cv_date.liquid d=e.start_date %}
+  "2023-10" -> "Oct 2023", "present" -> "Present", anything else (e.g. "2023") as is.
+{%- endcomment -%}
+{%- assign d = include.d | append: '' | strip -%}
+{%- if d == 'present' -%}
+  Present
+{%- elsif d.size == 7 and d contains '-' -%}
+  {{- d | append: '-01' | date: '%b %Y' -}}
+{%- else -%}
+  {{- d -}}
+{%- endif -%}
