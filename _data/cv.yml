@@ -16,6 +16,9 @@ cv:
     - network: GitHub
       username: gyubak
   sections:
+    research_interests:
+      - bullet: "Decision-oriented representation learning | World models | Reasoning–action interface"
+        resume: true
     education:
       - institution: University of Ulsan
         degree: B.S.

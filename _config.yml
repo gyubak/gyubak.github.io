@@ -11,7 +11,7 @@ contact_note: >
 description: # left empty on purpose: no site-wide summary in link previews
 footer_text: >
   Built with <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> · Jekyll · GitHub Pages
-keywords: autonomous driving, robotics, machine learning, trajectory prediction
+keywords: autonomous driving, robotics, representation learning, world models, vision-language-action, trajectory prediction
 lang: ko # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.svg # image in /assets/img/ used as the favicon (an emoji also works)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
