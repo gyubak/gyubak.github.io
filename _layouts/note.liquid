@@ -45,17 +45,33 @@ layout: default
 
       {{ content }}
 
+      {%- comment -%}
+        Previous / next stay inside the same section and subject (e.g. Reviews > Paper),
+        ordered by date: previous = older, next = newer.
+      {%- endcomment -%}
+      {% assign siblings = site.posts | where: 'section', page.section %}
+      {% if page.subject %}{% assign siblings = siblings | where: 'subject', page.subject %}{% endif %}
+      {% assign siblings = siblings | sort: 'date' %}
+      {% assign here = 0 %}
+      {% for p in siblings %}
+        {% if p.url == page.url %}{% assign here = forloop.index0 %}{% endif %}
+      {% endfor %}
+      {% assign prev_post = nil %}
+      {% if here > 0 %}{% assign prev_i = here | minus: 1 %}{% assign prev_post = siblings[prev_i] %}{% endif %}
+      {% assign next_i = here | plus: 1 %}
+      {% assign next_post = siblings[next_i] %}
+
       <nav class="prev-next" aria-label="이전 다음 글">
-        {% if page.previous %}
-          <a href="{{ page.previous.url | relative_url }}"
-            ><span class="prev-next-label">← 이전 글</span><span>{{ page.previous.title }}</span></a
+        {% if prev_post %}
+          <a href="{{ prev_post.url | relative_url }}"
+            ><span class="prev-next-label">← 이전 글</span><span>{{ prev_post.title }}</span></a
           >
         {% else %}
           <span></span>
         {% endif %}
-        {% if page.next %}
-          <a class="is-next" href="{{ page.next.url | relative_url }}"
-            ><span class="prev-next-label">다음 글 →</span><span>{{ page.next.title }}</span></a
+        {% if next_post %}
+          <a class="is-next" href="{{ next_post.url | relative_url }}"
+            ><span class="prev-next-label">다음 글 →</span><span>{{ next_post.title }}</span></a
           >
         {% endif %}
       </nav>
