@@ -7,13 +7,13 @@ layout: default
 {%- endcomment -%}
 {% case page.section %}
   {% when 'basic' -%}
-    {%- assign section_label = '기초' -%}
-    {%- assign section_hash = '' %}
+    {%- assign section_label = 'Fundamentals' -%}
+    {%- assign section_hash = '#basic' %}
   {% when 'applied' -%}
-    {%- assign section_label = '응용' -%}
-    {%- assign section_hash = '' %}
+    {%- assign section_label = 'Applications' -%}
+    {%- assign section_hash = '#applied' %}
   {% when 'review' -%}
-    {%- assign section_label = 'Review' -%}
+    {%- assign section_label = 'Reviews' -%}
     {%- assign section_hash = '#review' %}
   {% else -%}
     {%- assign section_label = '' -%}

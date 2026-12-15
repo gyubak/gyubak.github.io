@@ -6,17 +6,20 @@
 # - 과목을 추가하거나 순서를 바꾸려면 이 파일만 고치면 됩니다.
 
 tabs:
-  - id: basic-applied
-    label: 기초 · 응용
+  - id: basic
+    label: Fundamentals
     groups:
       - id: basic
-        title: 기초
+        title:
         subjects: [확률·통계, 선형대수, 최적화, 제어, 딥러닝]
+  - id: applied
+    label: Applications
+    groups:
       - id: applied
-        title: 응용
+        title:
         subjects: [표준·규정, 도구·인프라, 시스템 설계]
   - id: review
-    label: Review
+    label: Reviews
     groups:
       - id: review
         title:

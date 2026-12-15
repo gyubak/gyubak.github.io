@@ -781,8 +781,12 @@ h3[id] {
 
 .study-columns {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 40px;
+  grid-template-columns: repeat(3, minmax(0, 1fr)); // Fundamentals, Applications, Reviews
+  gap: 24px;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
 }
 
 .study-column {

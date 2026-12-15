@@ -113,41 +113,27 @@ layout: default
   </section>
 {% endif %}
 
-{% assign study_posts = site.posts | where_exp: 'p', "p.section == 'basic' or p.section == 'applied'" %}
-{% assign review_posts = site.posts | where: 'section', 'review' %}
+{%- comment -%} Study: one column per section (Fundamentals, Applications, Reviews), latest three posts each. {%- endcomment -%}
 <section class="home-section" aria-labelledby="home-study">
   <h2 id="home-study">Study</h2>
   <div class="study-columns">
-    <div class="study-column paper-card home-list-card">
-      <div class="study-column-head">
-        <h3>기초 · 응용</h3>
-        <a href="{{ '/study/' | relative_url }}">전체 보기 →</a>
+    {% for tab in site.data.study.tabs %}
+      {% assign tab_posts = site.posts | where: 'section', tab.id %}
+      <div class="study-column paper-card home-list-card">
+        <div class="study-column-head">
+          <h3>{{ tab.label }}</h3>
+          <a href="{{ '/study/' | relative_url }}#{{ tab.id }}">전체 보기 →</a>
+        </div>
+        {% for post in tab_posts limit: 3 %}
+          <a class="study-item" href="{{ post.url | relative_url }}">
+            <span class="paper-label {% if tab.id == 'review' %}is-warm{% else %}is-accent{% endif %}">{{ post.subject }}</span>
+            <span class="study-item-title">{{ post.title }}</span>
+          </a>
+        {% else %}
+          <p class="empty-note">아직 글이 없어요.</p>
+        {% endfor %}
       </div>
-      {% for post in study_posts limit: 3 %}
-        <a class="study-item" href="{{ post.url | relative_url }}">
-          <span class="paper-label is-accent">
-            {%- if post.section == 'basic' %}기초{% else %}응용{% endif %} | {{ post.subject -}}
-          </span>
-          <span class="study-item-title">{{ post.title }}</span>
-        </a>
-      {% else %}
-        <p class="empty-note">아직 글이 없어요.</p>
-      {% endfor %}
-    </div>
-    <div class="study-column paper-card home-list-card">
-      <div class="study-column-head">
-        <h3>Review</h3>
-        <a href="{{ '/study/#review' | relative_url }}">전체 보기 →</a>
-      </div>
-      {% for post in review_posts limit: 3 %}
-        <a class="study-item" href="{{ post.url | relative_url }}">
-          <span class="paper-label is-warm">{{ post.subject }}</span>
-          <span class="study-item-title">{{ post.title }}</span>
-        </a>
-      {% else %}
-        <p class="empty-note">아직 글이 없어요.</p>
-      {% endfor %}
-    </div>
+    {% endfor %}
   </div>
 </section>
 </div>
