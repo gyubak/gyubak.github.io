@@ -1337,6 +1337,29 @@ h3[id] {
   border-bottom: 1px solid var(--paper-line-strong);
 }
 
+// Reference line under the subject title, e.g. "Reference  Stanford CS229"
+.study-refs {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+
+  a {
+    color: var(--ink-body);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+    &:hover {
+      color: var(--accent);
+    }
+  }
+}
+
+.study-refs-label {
+  margin-right: 8px;
+  font-weight: 600;
+  color: var(--ink-mute);
+}
+
 .study-row {
   display: flex;
   flex-wrap: wrap;

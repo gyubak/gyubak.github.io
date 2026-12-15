@@ -223,6 +223,8 @@
     var groupsEl = box.querySelector("[data-study-groups]");
     var groupLabel = box.querySelector("[data-study-group-label]");
     var subjectLabel = box.querySelector("[data-study-subject-label]");
+    var refsEl = box.querySelector("[data-study-refs]");
+    var references = data.references || {};
     var postsEl = box.querySelector("[data-study-posts]");
 
     function firstSubject(tab) {
@@ -237,13 +239,13 @@
       return null;
     }
 
-    // Hash: #<tab> or #<tab>/<subject>. "#review" from the home page also works.
+    // Hash: #<tab> or #<tab>/<subject>. "#reviews" from the home page also works.
     function readHash() {
       var raw = decodeURIComponent(window.location.hash.replace(/^#/, ""));
       var parts = raw.split("/");
       var tab = findTab(parts[0]);
       if (!tab) {
-        // also accept a bare group id such as "review" or "basic"
+        // also accept a bare group id such as "reviews" or "fundamentals"
         for (var i = 0; i < tabs.length && !tab; i++) {
           for (var g = 0; g < tabs[i].groups.length; g++) {
             if (tabs[i].groups[g].id === parts[0]) tab = tabs[i];
@@ -327,6 +329,31 @@
       // posts
       groupLabel.textContent = activeGroup.title || tab.label;
       subjectLabel.textContent = state.subject;
+
+      // references for this subject, e.g. "Reference  Stanford CS229: Machine Learning"
+      var refs = references[state.subject] || [];
+      refsEl.innerHTML = "";
+      refsEl.hidden = !refs.length;
+      if (refs.length) {
+        var lab = document.createElement("span");
+        lab.className = "study-refs-label";
+        lab.textContent = "Reference";
+        refsEl.appendChild(lab);
+        refs.forEach(function (r, i) {
+          if (i) refsEl.appendChild(document.createTextNode(", "));
+          var node;
+          if (r.url) {
+            node = document.createElement("a");
+            node.href = r.url;
+            node.target = "_blank";
+            node.rel = "noopener";
+          } else {
+            node = document.createElement("span");
+          }
+          node.textContent = r.title;
+          refsEl.appendChild(node);
+        });
+      }
       var list = posts.filter(function (p) {
         return p.section === activeGroup.id && p.subject === state.subject;
       });

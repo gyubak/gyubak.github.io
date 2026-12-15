@@ -9,7 +9,7 @@
   {%- assign items = items | push: item -%}
 {%- endfor -%}
 <script type="application/json" id="study-data">
-  {"tabs": {{ site.data.study.tabs | jsonify }}, "posts": [{{ items | join: ',' }}]}
+  {"tabs": {{ site.data.study.tabs | jsonify }}, "references": {{ site.data.study.references | jsonify }}, "posts": [{{ items | join: ',' }}]}
 </script>
 
 <div class="study-browser" data-study-browser>
@@ -28,6 +28,7 @@
     <section class="two-col-main study-list" aria-live="polite">
       <p class="study-list-group" data-study-group-label></p>
       <h2 class="study-list-title" data-study-subject-label></h2>
+      <p class="study-refs" data-study-refs hidden></p>
       <div data-study-posts>
         <noscript>
           {% for post in site.posts %}

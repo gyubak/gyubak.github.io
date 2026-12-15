@@ -1,26 +1,50 @@
 # Study 페이지의 분류 구조입니다.
 #
 # - 글(_posts)의 머리말에 `section`과 `subject`를 적으면 여기 분류에 맞춰 정리됩니다.
-#     section: basic | applied | review
+#     section: fundamentals | applications | reviews
 #     subject: 아래 subjects 목록에 있는 이름 그대로
 # - 과목을 추가하거나 순서를 바꾸려면 이 파일만 고치면 됩니다.
+# - 한 탭 안의 그룹(title)은 Study 페이지 왼쪽 목록에서 과목을 묶는 제목입니다.
+#   그룹의 id는 그 탭의 section 값과 같게 둡니다.
+# - references: 과목별 참고 자료. 그 과목의 글 목록 위에 표시됩니다.
 
 tabs:
-  - id: basic
+  - id: fundamentals
     label: Fundamentals
     groups:
-      - id: basic
-        title:
-        subjects: [확률·통계, 선형대수, 최적화, 제어, 딥러닝]
-  - id: applied
+      - id: fundamentals
+        title: 수학
+        subjects: [선형대수, 확률과통계, 랜덤프로세스]
+      - id: fundamentals
+        title: 컴퓨터 과학
+        subjects: [자료구조, 알고리즘]
+      - id: fundamentals
+        title: 인공지능
+        subjects: [머신러닝, 딥러닝, 강화학습]
+  - id: applications
     label: Applications
     groups:
-      - id: applied
+      - id: applications
         title:
-        subjects: [표준·규정, 도구·인프라, 시스템 설계]
-  - id: review
+        subjects: [표준, 규정]
+  - id: reviews
     label: Reviews
     groups:
-      - id: review
+      - id: reviews
         title:
         subjects: [Paper, Release]
+
+references:
+  # 과목 이름(위 subjects와 똑같이): 참고 자료 목록. url은 없어도 됩니다.
+  선형대수:
+    - title: "MIT 18.06: Linear Algebra"
+      url: https://web.mit.edu/18.06/www/
+  머신러닝:
+    - title: "Stanford CS229: Machine Learning"
+      url: https://cs229.stanford.edu/
+  딥러닝:
+    - title: "Stanford CS231n: Deep Learning for Computer Vision"
+      url: "https://cs231n.stanford.edu/"
+  강화학습:
+    - title: "Stanford CS224r: Deep Reinforcement Learning"
+      url: "https://cs224r.stanford.edu/"

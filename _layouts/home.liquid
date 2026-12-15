@@ -126,7 +126,7 @@ layout: default
         </div>
         {% for post in tab_posts limit: 3 %}
           <a class="study-item" href="{{ post.url | relative_url }}">
-            <span class="paper-label {% if tab.id == 'review' %}is-warm{% else %}is-accent{% endif %}">{{ post.subject }}</span>
+            <span class="paper-label {% if tab.id == 'reviews' %}is-warm{% else %}is-accent{% endif %}">{{ post.subject }}</span>
             <span class="study-item-title">{{ post.title }}</span>
           </a>
         {% else %}

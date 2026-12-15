@@ -3,18 +3,18 @@ layout: default
 ---
 {%- comment -%}
   A Study post (files in _posts/).
-  Front matter: title, section (basic | applied | review), subject, tags, last_modified_at (optional)
+  Front matter: title, section (fundamentals | applications | reviews), subject, tags, last_modified_at (optional)
 {%- endcomment -%}
 {% case page.section %}
-  {% when 'basic' -%}
+  {% when 'fundamentals' -%}
     {%- assign section_label = 'Fundamentals' -%}
-    {%- assign section_hash = '#basic' %}
-  {% when 'applied' -%}
+    {%- assign section_hash = '#fundamentals' %}
+  {% when 'applications' -%}
     {%- assign section_label = 'Applications' -%}
-    {%- assign section_hash = '#applied' %}
-  {% when 'review' -%}
+    {%- assign section_hash = '#applications' %}
+  {% when 'reviews' -%}
     {%- assign section_label = 'Reviews' -%}
-    {%- assign section_hash = '#review' %}
+    {%- assign section_hash = '#reviews' %}
   {% else -%}
     {%- assign section_label = '' -%}
     {%- assign section_hash = '' %}

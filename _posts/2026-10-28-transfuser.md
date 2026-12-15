@@ -1,6 +1,6 @@
 ---
 title: "TransFuser: Imitation with Transformer-Based Sensor Fusion for Autonomous Driving"
-section: review
+section: reviews
 subject: Paper
 tags: [TransFuser, review]
 # review guideline
