@@ -8,7 +8,7 @@ tags: [linear algebra]
 
 > 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 MIT 18.06 Linear Algebra, Spring 2005(https://youtube.com/playlist?list=PLE7DDD91010BC51F8) Lecture 21, 22에 해당합니다.
 
-## 0 TL;DR
+## 0 Summary
 
 고유벡터는 $A$를 곱해도 방향이 바뀌지 않는 벡터이고 고유값은 그때 곱해지는 배수이다. 고유값은 $\det(A - \lambda I) = 0$으로 구한다. 독립인 고유벡터가 $n$개 있으면 $A = S\Lambda S^{-1}$로 대각화할 수 있고 거듭제곱이 $A^k = S\Lambda^k S^{-1}$로 단순해진다. 이를 이용하면 $u_{k+1} = Au_k$ 형태의 차분 방정식을 고유값의 거듭제곱으로 풀 수 있다.
 

@@ -8,7 +8,7 @@ tags: [linear algebra]
 
 > 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 MIT 18.06 Linear Algebra, Spring 2005(https://youtube.com/playlist?list=PLE7DDD91010BC51F8) Lecture 14, 15, 16에 해당합니다.
 
-## 0 TL;DR
+## 0 Summary
 
 행공간과 영공간은 서로 직교하고 열공간과 왼쪽 영공간도 서로 직교한다. $Ax = b$의 해가 없을 때는 $b$를 열공간에 사영한 $p$에 대해 $A\hat{x} = p$를 푼다. 이 해는 정규 방정식 $A^T A \hat{x} = A^T b$로 구하며 오차의 제곱합 $\lVert Ax - b \rVert^2$를 최소화하는 최소제곱 해와 같다.
 

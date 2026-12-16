@@ -8,7 +8,7 @@ tags: [linear algebra]
 
 > 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 MIT 18.06 Linear Algebra, Spring 2005(https://youtube.com/playlist?list=PLE7DDD91010BC51F8) Lecture 5, 6에 해당합니다.
 
-## 0 TL;DR
+## 0 Summary
 
 벡터 공간은 덧셈과 스칼라배에 대해 닫혀 있는 벡터들의 집합이다. 행렬 $A$에서는 두 가지 부분공간이 나온다. 하나는 $A$의 열들의 모든 선형 결합인 열공간 $C(A)$이고 다른 하나는 $Ax = 0$의 모든 해인 영공간 $N(A)$이다. $Ax = b$는 $b$가 열공간에 있을 때만 해를 갖는다.
 
