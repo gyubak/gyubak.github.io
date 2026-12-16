@@ -25,5 +25,4 @@ __pycache__/
 drafts/
 
 # Raw study notes used only as source material for posts (not published)
-ISO21448/
-Linear Algebra/
+_sources/

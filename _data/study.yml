@@ -26,7 +26,7 @@ tabs:
     groups:
       - id: applications
         title:
-        subjects: [표준, 규정]
+        subjects: [표준, 규정, 최적설계]
   - id: reviews
     label: Reviews
     groups:
@@ -45,6 +45,7 @@ references:
   딥러닝:
     - title: "Stanford CS231n: Deep Learning for Computer Vision"
       url: "https://cs231n.stanford.edu/"
+    - title: "밑바닥부터 시작하는 딥러닝 2 (사이토 고키)"
   강화학습:
     - title: "Stanford CS224r: Deep Reinforcement Learning"
       url: "https://cs224r.stanford.edu/"

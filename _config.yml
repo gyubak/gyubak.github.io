@@ -233,8 +233,7 @@ exclude:
   - docker-compose-slim.yml
   - docs/
   - drafts/
-  - ISO21448/
-  - Linear Algebra/
+  - _sources/
   - Gemfile
   - Gemfile.lock
   - LICENSE
