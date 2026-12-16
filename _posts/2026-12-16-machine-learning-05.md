@@ -6,9 +6,9 @@ subject: 머신러닝
 tags: [machine learning, CS229]
 ---
 
-> Stanford CS229 강의 노트를 정리한 글이다.
+> 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 Stanford CS229 Machine Learning, Autumn 2018(https://youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)와 Stanford CS229 Machine Learning, Spring 2022(https://youtube.com/playlist?list=PLoROMvodv4rNyWOpJg_Yh4NSqI4Z4vOYy)에 해당합니다.
 
-## 0 Summary
+## Summary
 
 특징 사상 $\phi(x)$로 입력을 고차원으로 보내면 선형 모델로도 비선형 관계를 표현할 수 있다. 커널 트릭은 알고리즘 전체를 내적으로만 쓴 뒤 내적을 커널 함수 $K(x, z) = \phi(x)^T \phi(z)$로 바꾸어 $\phi(x)$를 직접 계산하지 않는다. 서포트 벡터 머신(SVM)은 데이터와 결정 경계 사이의 기하적 마진을 최대화하는 최적 마진 분류기에 커널 트릭을 결합한 것이다.
 

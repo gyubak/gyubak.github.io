@@ -8,7 +8,7 @@ tags: [linear algebra]
 
 > 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 MIT 18.06 Linear Algebra, Spring 2005(https://youtube.com/playlist?list=PLE7DDD91010BC51F8) Lecture 7, 8에 해당합니다.
 
-## 0 Summary
+## Summary
 
 $Ax = 0$의 해는 자유 변수마다 하나씩 구한 특수해들의 선형 결합이다. 기약 행 사다리꼴 $R = [I \ \ F]$를 쓰면 특수해를 $[-F; \ I]$ 형태로 한 번에 얻는다. $Ax = b$의 완전한 해는 특수해 하나 $x_p$에 영공간의 모든 벡터를 더한 $x_p + x_n$이다. 해의 개수는 rank $r$과 행렬 크기 $m$과 $n$의 관계로 결정된다.
 

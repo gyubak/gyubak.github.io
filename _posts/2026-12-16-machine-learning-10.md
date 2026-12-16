@@ -6,9 +6,9 @@ subject: 머신러닝
 tags: [machine learning, CS229]
 ---
 
-> Stanford CS229 강의 노트를 정리한 글이다.
+> 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 Stanford CS229 Machine Learning, Autumn 2018(https://youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)에 해당합니다.
 
-## 0 Summary
+## Summary
 
 주성분 분석(PCA)은 데이터의 분산이 가장 큰 방향을 찾아 고차원 데이터를 저차원으로 사영한다. 그 방향은 공분산 행렬의 고유벡터이며 확률 모델 없이 선형대수만으로 구한다. 독립 성분 분석(ICA)은 여러 신호가 섞인 관측값에서 서로 독립인 원래 신호를 분리한다. ICA는 원래 신호가 가우시안이 아니라는 가정이 있어야 가능하며 최대 우도로 분리 행렬을 학습한다.
 

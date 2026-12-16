@@ -6,9 +6,9 @@ subject: 머신러닝
 tags: [machine learning, CS229, reinforcement learning]
 ---
 
-> Stanford CS229 강의 노트를 정리한 글이다.
+> 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 Stanford CS229 Machine Learning, Autumn 2018(https://youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)에 해당합니다.
 
-## 0 Summary
+## Summary
 
 강화 학습은 매 순간의 정답 대신 보상 함수만 주어진 상태에서 좋은 행동 방식인 정책을 학습한다. 문제는 마르코프 결정 과정(MDP)으로 정의하며 각 상태의 가치는 벨만 방정식을 만족한다. 가치 반복은 벨만 방정식을 반복 적용하여 최적 가치 함수를 구하고 정책 반복은 정책 평가와 정책 개선을 번갈아 한다. 상태가 연속이면 가치 함수를 특징의 선형 결합으로 근사하는 적합 가치 반복을 쓴다. 선형 시스템과 이차 비용에서는 LQR로 최적 정책을 정확히 구할 수 있다.
 

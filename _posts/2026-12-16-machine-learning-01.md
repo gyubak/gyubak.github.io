@@ -6,9 +6,9 @@ subject: 머신러닝
 tags: [machine learning, CS229]
 ---
 
-> Stanford CS229 강의 노트를 정리한 글이다.
+> 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 Stanford CS229 Machine Learning, Autumn 2018(https://youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)에 해당합니다.
 
-## 0 Summary
+## Summary
 
 지도 학습은 입력 $x$와 정답 $y$가 주어진 데이터로 $x$에서 $y$를 예측하는 가설 $h$를 학습한다. 선형 회귀는 $h_\theta(x) = \theta^T x$로 두고 오차 제곱합 $J(\theta)$를 최소화하는 $\theta$를 찾는다. 해는 경사 하강법으로 반복해서 구할 수도 있고 정규 방정식 $\theta = (X^T X)^{-1} X^T y$로 한 번에 구할 수도 있다.
 

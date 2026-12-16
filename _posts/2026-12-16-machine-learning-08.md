@@ -6,9 +6,9 @@ subject: 머신러닝
 tags: [machine learning, CS229]
 ---
 
-> Stanford CS229 강의 노트를 정리한 글이다.
+> 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 Stanford CS229 Machine Learning, Spring 2022(https://youtube.com/playlist?list=PLoROMvodv4rNyWOpJg_Yh4NSqI4Z4vOYy)에 해당합니다.
 
-## 0 Summary
+## Summary
 
 신경망은 선형 변환과 비선형 활성화 함수를 여러 번 합성한 모델이다. 역전파는 연쇄 법칙을 출력에서 입력 방향으로 적용하여 모든 파라미터의 기울기를 한 번에 계산하는 방법이다. 미분 가능한 연산으로 이루어진 함수라면 기울기를 함수값 계산과 같은 차수의 시간에 구할 수 있다. 이 덕분에 파라미터가 아무리 많아도 경사 하강법으로 신경망을 학습할 수 있다.
 

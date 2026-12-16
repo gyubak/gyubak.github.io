@@ -6,9 +6,9 @@ subject: 머신러닝
 tags: [machine learning, CS229]
 ---
 
-> Stanford CS229 강의 노트를 정리한 글이다.
+> 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 Stanford CS229 Machine Learning, Autumn 2018(https://youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)에 해당합니다.
 
-## 0 Summary
+## Summary
 
 지수족은 베르누이 분포와 가우시안 분포를 비롯한 여러 분포를 하나의 형태로 묶은 것이다. 일반화 선형 모델(GLM)은 출력이 지수족을 따르고 자연 파라미터가 $\theta^T x$라는 가정에서 출발한다. 이 가정만으로 선형 회귀와 로지스틱 회귀와 소프트맥스 회귀가 모두 같은 틀에서 유도되고 학습 규칙도 같은 모양이 된다.
 

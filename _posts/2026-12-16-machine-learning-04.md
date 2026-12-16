@@ -6,9 +6,9 @@ subject: 머신러닝
 tags: [machine learning, CS229]
 ---
 
-> Stanford CS229 강의 노트를 정리한 글이다.
+> 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 Stanford CS229 Machine Learning, Autumn 2018(https://youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)에 해당합니다.
 
-## 0 Summary
+## Summary
 
 판별 모델은 $p(y \mid x)$를 직접 학습하고 생성 모델은 $p(x \mid y)$와 $p(y)$를 학습한 뒤 베이즈 정리로 $p(y \mid x)$를 계산한다. 가우시안 판별 분석(GDA)은 $p(x \mid y)$를 다변량 가우시안으로 두고 나이브 베이즈는 특징들이 조건부 독립이라고 가정한다. 두 모델은 데이터 개수를 세거나 평균과 공분산을 계산하는 것만으로 학습되므로 빠르다. 대신 가정이 강해서 정확도는 로지스틱 회귀보다 낮은 경우가 많다.
 

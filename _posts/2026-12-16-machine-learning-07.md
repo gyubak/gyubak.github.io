@@ -6,9 +6,9 @@ subject: 머신러닝
 tags: [machine learning, CS229]
 ---
 
-> Stanford CS229 강의 노트(Discussion Section: Learning Theory)를 정리한 글이다.
+> 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 Stanford CS229 Machine Learning, Autumn 2018(https://youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)에 해당합니다.
 
-## 0 Summary
+## Summary
 
 학습 알고리즘은 유한한 데이터로 파라미터를 추정하는 추정기이므로 그 결과에는 편향과 분산이 있다. 일반화 오차는 근사 오차와 추정 오차와 줄일 수 없는 오차로 나뉜다. 경험적 위험을 최소화한 가설이 실제로도 좋다는 것은 합집합 한계와 호에프딩 부등식으로 보일 수 있다. 가설이 $k$개일 때 일반화 오차는 높은 확률로 최선의 가설보다 $2\sqrt{\frac{1}{2m}\log\frac{2k}{\delta}}$ 이상 나빠지지 않는다.
 

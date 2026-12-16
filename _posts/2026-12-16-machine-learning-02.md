@@ -6,9 +6,9 @@ subject: 머신러닝
 tags: [machine learning, CS229]
 ---
 
-> Stanford CS229 강의 노트를 정리한 글이다.
+> 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 Stanford CS229 Machine Learning, Autumn 2018(https://youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)에 해당합니다.
 
-## 0 Summary
+## Summary
 
 국소 가중 회귀는 예측할 지점 근처의 데이터에 큰 가중치를 주어 회귀하는 비모수 방법이다. 오차가 가우시안 분포를 따른다고 가정하면 우도를 최대화하는 것은 최소제곱과 같아지며 이것이 제곱 오차를 쓰는 이유이다. 로지스틱 회귀는 시그모이드 함수로 $y = 1$일 확률을 모델링하고 로그 우도를 경사 상승법으로 최대화한다. 뉴턴 방법은 이 최적화를 훨씬 적은 반복으로 끝내며 퍼셉트론은 시그모이드를 계단 함수로 바꾼 극단적인 형태이다.
 

@@ -6,9 +6,9 @@ subject: 머신러닝
 tags: [machine learning, CS229]
 ---
 
-> Stanford CS229 강의 노트를 정리한 글이다.
+> 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 Stanford CS229 Machine Learning, Autumn 2018(https://youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)와 Stanford CS229 Machine Learning, Spring 2022(https://youtube.com/playlist?list=PLoROMvodv4rNyWOpJg_Yh4NSqI4Z4vOYy)에 해당합니다.
 
-## 0 Summary
+## Summary
 
 머신러닝의 목표는 학습 데이터를 외우는 것이 아니라 처음 보는 데이터를 잘 예측하는 일반화이다. 모델이 너무 단순하면 편향이 커서 과소적합이 일어나고 너무 복잡하면 분산이 커서 과적합이 일어난다. 정규화는 파라미터의 크기에 벌점을 주어 과적합을 막는다. 모델과 하이퍼파라미터는 학습 세트와 개발 세트와 시험 세트를 나누어 고르며 데이터가 적으면 교차 검증을 쓴다.
 

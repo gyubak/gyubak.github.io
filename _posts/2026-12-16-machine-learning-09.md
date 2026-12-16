@@ -6,9 +6,9 @@ subject: 머신러닝
 tags: [machine learning, CS229]
 ---
 
-> Stanford CS229 강의 노트를 정리한 글이다.
+> 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 Stanford CS229 Machine Learning, Autumn 2018(https://youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)에 해당합니다.
 
-## 0 Summary
+## Summary
 
 K-means는 데이터를 가장 가까운 중심에 배정하는 단계와 중심을 다시 계산하는 단계를 반복한다. 가우시안 혼합 모델은 각 데이터가 보이지 않는 잠재 변수가 고른 가우시안에서 생성되었다고 본다. EM 알고리즘은 잠재 변수의 분포를 추정하는 E 단계와 파라미터를 갱신하는 M 단계를 반복한다. 이는 젠센 부등식으로 만든 로그 우도의 하한을 반복해서 최대화하는 것과 같다. 요인 분석은 차원이 데이터 수보다 클 때 저차원의 잠재 변수로 데이터를 설명한다.
 
