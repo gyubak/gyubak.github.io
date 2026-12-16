@@ -7,6 +7,7 @@ tags: [linear algebra]
 ---
 
 > 이 게시글은 필자가 강의를 직접 듣고 노트한 자료를 가지고 AI를 이용해 정리한 게시글입니다. 필자의 불충분한 노트테이킹 일부에 대하여 AI가 내용을 보충했을 수 있습니다. 강의는 MIT 18.06 Linear Algebra, Spring 2005(https://youtube.com/playlist?list=PLE7DDD91010BC51F8) Lecture 17에 해당합니다.
+
 ## 0 TL;DR
 
 정규직교 벡터를 열로 갖는 행렬 $Q$는 $Q^T Q = I$를 만족하며 정사각이면 $Q^T = Q^{-1}$이다. $Q$를 쓰면 사영과 최소제곱이 $P = QQ^T$와 $\hat{x} = Q^T b$로 단순해진다. 그람-슈미트 과정은 독립인 벡터들을 정규직교 벡터로 바꾸며 그 결과는 $A = QR$로 정리된다.
