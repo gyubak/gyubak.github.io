@@ -14,7 +14,7 @@ tags: [TransFuser, review]
 
 > 참고한 논문 링크: https://arxiv.org/pdf/2205.15997
 
-## 0 TL;DR
+## Summary
 
 카메라 및 LiDAR 데이터 인코딩 중간 중간에 attention으로 fusion하여 global context를 도출하는 방식의 TransFuser가 단순한 single-stage imitation learning으로 CARLA에서 SOTA 수준의 주행 성능을 보여주었다.
 
