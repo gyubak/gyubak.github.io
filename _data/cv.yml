@@ -17,7 +17,7 @@ cv:
       username: gyubak
   sections:
     research_interests:
-      - bullet: "Decision-oriented representation learning | World models | Reasoning–action interface"
+      - bullet: "Reasoning-action consistency | Decision verification | World models"
         resume: true
     education:
       - institution: University of Ulsan

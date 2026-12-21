@@ -810,10 +810,16 @@ h3[id] {
   padding: 16px 0;
   border-bottom: 1px solid var(--paper-line);
 
+  // Long titles stop at two lines and end with "...".
   .study-item-title {
     font-size: 16px;
     line-height: 1.6;
     color: var(--ink);
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
   }
 
   &:hover .study-item-title {
@@ -1702,6 +1708,8 @@ h3[id] {
 
 .project-row-meta {
   flex: 0 0 auto;
+  font-size: 14px;
+  font-weight: 400; // paper-label's 500 read as bold here
   display: flex;
   flex-direction: column;
   align-items: flex-end; // period on top, partner right below it
