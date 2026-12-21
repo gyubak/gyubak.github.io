@@ -10,7 +10,7 @@ code: https://github.com/gyubak/yesman
 thumbnail: /assets/img/yesman/thumb_fig3_front.jpg
 ---
 
-## TL;DR
+## Summary
 
 VLM의 고수준 결정(high-level decision, 이하 결정)을 입력받는 E2E planner를 모방학습으로 실행 가능한 결정만 학습시키면 VLM의 틀린 결정에서 28.5%의 안전율(no-infraction rate)을 보이며 대체적으로 안전한 경로를 생성하지 못한다. 실행 불가능한 결정의 예를 함께 학습시키면 안전율이 70.9%로 개선된다.
 
