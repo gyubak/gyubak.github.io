@@ -592,22 +592,21 @@ h3[id] {
   display: flex;
   flex-direction: column;
   gap: 32px;
-  padding: 8px 0 64px; // with the sheet's 40px: the same 48px above the banner as beside it
+  padding: 0 0 64px;
 }
 
 // Introduction on the left, profile photo in the free space on the right.
 .home-hero-main {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
-  gap: 48px;
+  align-items: center;
+  gap: 40px;
 }
 
 .home-photo {
   flex: none;
-  width: 180px;
+  width: 210px;
   aspect-ratio: 3 / 4;
-  margin-top: 12px; // top edge level with the top of the name
   object-fit: cover;
   border: 1px solid var(--paper-line);
   border-radius: 12px;
@@ -675,6 +674,14 @@ h3[id] {
     width: 100%;
     height: auto;
   }
+}
+
+// The home banner runs to the sheet's top and side edges: the negative margins
+// cancel the paper-sheet padding, and the corners follow the sheet's inner radius.
+.home-demo-frame {
+  margin: -40px -48px 0;
+  border: 0;
+  border-radius: 11px 11px 0 0;
 }
 
 .home-section {
@@ -1482,13 +1489,18 @@ h3[id] {
 
   .home-hero-main {
     flex-direction: column;
+    align-items: flex-start;
     gap: 16px;
   }
 
   .home-photo {
     order: -1;
-    width: 108px;
-    margin-top: 0;
+    width: 126px;
+  }
+
+  .home-demo-frame {
+    margin: -24px -16px 0;
+    border-radius: 7px 7px 0 0;
   }
 
   .two-col {
