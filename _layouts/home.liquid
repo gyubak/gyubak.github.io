@@ -57,7 +57,11 @@ layout: default
         {% include paper_placeholder.liquid kind='bev' %}
       {% endif %}
     </div>
-    <figcaption>{{ page.demo_caption | default: '[내 모델의 데모 GIF/영상 자리]' }}</figcaption>
+    {% if page.demo_caption %}
+      <figcaption>{{ page.demo_caption }}</figcaption>
+    {% elsif page.demo == nil %}
+      <figcaption>[내 모델의 데모 GIF/영상 자리]</figcaption>
+    {% endif %}
   </figure>
 </section>
 

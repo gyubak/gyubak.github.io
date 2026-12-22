@@ -7,7 +7,7 @@ permalink: /
 display_name: 박규현 # 크게 보일 이름 (비우면 사이트 제목)
 display_name_en: Gyuhyeon Bak # 옆에 회색으로 보일 영문 이름 (필요 없으면 지우세요)
 demo: /assets/img/yesman/demo_fig3_front.jpg # 데모 GIF·영상·이미지 경로
-demo_caption: "VLM이 늦은 우회전을 지시하자 주황색 경로의 planner는 그 결정을 따라 교통섬으로 향하고 파란색 경로의 planner는 human driver처럼 회전한다."
+# demo_caption: "VLM이 늦은 우회전을 지시하자 주황색 경로의 planner는 그 결정을 따라 교통섬으로 향하고 파란색 경로의 planner는 human driver처럼 회전한다."
 
 interests:
   - title: Reasoning-Action Consistency

@@ -592,16 +592,15 @@ h3[id] {
 // @56px sits 4.8px below its baseline and starts 4.1px right of its origin;
 // with a 70px line box its baseline is 59.5px down. So the line box starts
 // 17.1px down and 3.1px left.
+// Name and intro on top, the demo below as a full-width banner (the demo is a wide panorama).
 .home-hero {
   display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 56px;
+  flex-direction: column;
+  gap: 40px;
   padding: 17.1px 0 64px;
 }
 
 .home-hero-text {
-  flex: 1 1 400px;
   min-width: 0;
   display: flex;
   flex-direction: column;
@@ -630,14 +629,13 @@ h3[id] {
 
 .home-intro p {
   margin: 0;
-  max-width: 480px;
+  max-width: 720px;
   font-size: 18px;
   line-height: 1.75;
   color: var(--ink-body);
 }
 
 .home-demo {
-  flex: 1 1 460px;
   min-width: 0;
   margin: 0;
   display: flex;
