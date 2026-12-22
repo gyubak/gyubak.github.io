@@ -584,20 +584,33 @@ h3[id] {
 
 /* -------------------------------------------------------------------- home */
 
-// The name's ink box shares its bottom-left corner with the page titles on
-// Research / Study / Publications (40px heading, 40px below the header).
-// Measured when the headings were Gowun Batang 700 (now IBM Plex Sans KR, so
-// re-check by eye): "Research" @40px has its ink bottom 41.4px and
-// ink left 1px from the .paper-page top/left. "박규현" in Noto Sans KR 600
-// @56px sits 4.8px below its baseline and starts 4.1px right of its origin;
-// with a 70px line box its baseline is 59.5px down. So the line box starts
-// 17.1px down and 3.1px left.
-// Name and intro on top, the demo below as a full-width banner (the demo is a wide panorama).
+// The name's left ink edge lines up with the page titles on Research / Study /
+// Publications: "박규현" @56px starts about 4.1px right of its origin, hence the
+// -3.1px margin on .home-name.
+// The demo is a full-width banner on top; the name and intro follow below it.
 .home-hero {
   display: flex;
   flex-direction: column;
-  gap: 40px;
-  padding: 17.1px 0 64px;
+  gap: 32px;
+  padding: 8px 0 64px; // with the sheet's 40px: the same 48px above the banner as beside it
+}
+
+// Introduction on the left, profile photo in the free space on the right.
+.home-hero-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 48px;
+}
+
+.home-photo {
+  flex: none;
+  width: 180px;
+  aspect-ratio: 3 / 4;
+  margin-top: 12px; // top edge level with the top of the name
+  object-fit: cover;
+  border: 1px solid var(--paper-line);
+  border-radius: 12px;
 }
 
 .home-hero-text {
@@ -1463,8 +1476,19 @@ h3[id] {
   }
 
   .home-hero {
-    padding-top: 32px;
-    gap: 32px;
+    padding-top: 0;
+    gap: 24px;
+  }
+
+  .home-hero-main {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .home-photo {
+    order: -1;
+    width: 108px;
+    margin-top: 0;
   }
 
   .two-col {

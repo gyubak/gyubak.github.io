@@ -7,7 +7,8 @@ layout: default
   Front matter:
     display_name   name shown large (defaults to the site title)
     display_name_en  second name shown in grey beside it (optional)
-    demo           image, GIF or mp4 in /assets/ shown beside the name
+    photo          profile photo shown to the right of the introduction (optional)
+    demo           image, GIF or mp4 in /assets/ shown as a banner above the name
     demo_caption   caption under the demo
     interests      list of {title, text, stack}; stack is an optional keyword list
 {%- endcomment -%}
@@ -16,34 +17,6 @@ layout: default
 
 <div class="paper-sheet home-sheet">
 <section class="home-hero">
-  <div class="home-hero-text">
-    <h1 class="home-name">
-      <span class="home-name-main">{{ display_name }}</span>
-      {%- if page.display_name_en %}
-        <span class="home-name-en" lang="en">{{ page.display_name_en }}</span>
-      {%- endif %}
-    </h1>
-    <div class="home-intro">{{ content }}</div>
-    <div class="paper-links">
-      {% if socials.github_username %}
-        <a href="https://github.com/{{ socials.github_username }}" target="_blank" rel="noopener">
-          {% include paper_icon.liquid name='github' %}GitHub</a
-        >
-      {% endif %}
-      {% if socials.scholar_userid %}
-        <a href="https://scholar.google.com/citations?user={{ socials.scholar_userid }}" target="_blank" rel="noopener">
-          {% include paper_icon.liquid name='scholar' %}Scholar</a
-        >
-      {% endif %}
-      {% if socials.email %}
-        <a href="mailto:{{ socials.email }}">
-          {% include paper_icon.liquid name='email' -%}
-          {{- socials.email -}}
-        </a>
-      {% endif %}
-    </div>
-  </div>
-
   <figure class="home-demo">
     <div class="home-demo-frame">
       {% if page.demo %}
@@ -63,6 +36,39 @@ layout: default
       <figcaption>[내 모델의 데모 GIF/영상 자리]</figcaption>
     {% endif %}
   </figure>
+
+  <div class="home-hero-main">
+    <div class="home-hero-text">
+      <h1 class="home-name">
+        <span class="home-name-main">{{ display_name }}</span>
+        {%- if page.display_name_en %}
+          <span class="home-name-en" lang="en">{{ page.display_name_en }}</span>
+        {%- endif %}
+      </h1>
+      <div class="home-intro">{{ content }}</div>
+      <div class="paper-links">
+        {% if socials.github_username %}
+          <a href="https://github.com/{{ socials.github_username }}" target="_blank" rel="noopener">
+            {% include paper_icon.liquid name='github' %}GitHub</a
+          >
+        {% endif %}
+        {% if socials.scholar_userid %}
+          <a href="https://scholar.google.com/citations?user={{ socials.scholar_userid }}" target="_blank" rel="noopener">
+            {% include paper_icon.liquid name='scholar' %}Scholar</a
+          >
+        {% endif %}
+        {% if socials.email %}
+          <a href="mailto:{{ socials.email }}">
+            {% include paper_icon.liquid name='email' -%}
+            {{- socials.email -}}
+          </a>
+        {% endif %}
+      </div>
+    </div>
+    {% if page.photo %}
+      <img class="home-photo" src="{{ page.photo | relative_url }}" alt="{{ display_name }}">
+    {% endif %}
+  </div>
 </section>
 
 {% if page.interests %}
