@@ -17,7 +17,7 @@ cv:
       username: gyubak
   sections:
     research_interests:
-      - bullet: "Reasoning-action consistency | Decision verification | World models"
+      - bullet: "Reasoning | Vision-Language-Action Models | World Action Models"
         resume: true
     education:
       - institution: University of Ulsan
@@ -49,8 +49,8 @@ cv:
         start_date: 2026-09
         end_date: 2026-11
         highlights:
-          - "Ran a pre-registered controlled comparison that swaps only the temporal encoder (Mamba vs. GRU) on the Waymo Open Motion Dataset"
-          - "Found that Mamba reduced minADE₆ by 6.4% in standard prediction and 10.2% under occlusion, contrary to the pre-registered expectation"
+          - "Ran a controlled comparison that swaps only the temporal encoder (Mamba vs. GRU) on the Waymo Open Motion Dataset"
+          - "Found that Mamba reduced minADE₆ by 6.4% in standard prediction and 10.2% under occlusion"
           - "Code: [github.com/gyubak/inertnet](https://github.com/gyubak/inertnet)"
         resume: true
       - name: "YESMAN: How End-to-End Planners Respond to Wrong VLM Decisions"
